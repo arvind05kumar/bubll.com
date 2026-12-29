@@ -140,8 +140,11 @@ export async function POST(req: NextRequest) {
     }
 
     // 3. Server-side JSONL persistence so local/self-hosted submissions truly persist
-    const logDir =
-      process.env.INQUIRIES_LOG_DIR || path.join(process.cwd(), "data");
+    //    (use writable /tmp on serverless platforms such as Vercel when no email/webhook env is configured)
+    const defaultDir = process.env.VERCEL
+      ? path.join("/tmp", "bubll-data")
+      : path.join(process.cwd(), "data");
+    const logDir = process.env.INQUIRIES_LOG_DIR || defaultDir;
     await mkdir(logDir, { recursive: true });
     await appendFile(
       path.join(logDir, "inquiries.jsonl"),
