@@ -50,7 +50,7 @@ export default function HomePage() {
           <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-end mb-12">
             <div className="lg:col-span-7">
               <Reveal>
-                <p className="font-mono text-[11.5px] font-semibold uppercase tracking-[0.2em] text-electric">
+                <p className="text-[13px] font-semibold tracking-[0.04em] text-electric">
                   Introducing Bubll Smart Matrix
                 </p>
                 <h2 className="mt-3 font-avenue text-3xl font-medium tracking-[-0.02em] text-navy-900 sm:text-4xl lg:text-[48px] lg:leading-[1.08]">
@@ -103,8 +103,8 @@ export default function HomePage() {
       <section className="relative border-t border-slate-200/80 bg-white py-24 lg:py-32">
         <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
           <Reveal className="max-w-2xl mb-12">
-            <p className="font-mono text-[11.5px] font-semibold uppercase tracking-[0.2em] text-electric">
-              Interactive 3D Smart Building Model
+            <p className="text-[13px] font-semibold tracking-[0.04em] text-electric">
+              Interactive 3D Building Model
             </p>
             <h2 className="mt-3 font-avenue text-3xl font-medium tracking-[-0.02em] text-navy-900 sm:text-4xl lg:text-[46px] lg:leading-[1.08]">
               Every Building System,{" "}
@@ -128,12 +128,15 @@ export default function HomePage() {
       {/* SECTION 6 — SUSTAINABILITY */}
       <SustainabilityBand />
 
-      {/* SECTION 7 — WHY CHOOSE BUBLL */}
+      {/* SECTION 7 — TRUSTED ACROSS THE INDUSTRY (Directly above Why Choose Bubll) */}
+      <ClientsMarquee />
+
+      {/* SECTION 8 — WHY CHOOSE BUBLL */}
       <section className="relative bg-white py-24 lg:py-32">
         <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
           <div className="max-w-2xl">
             <Reveal>
-              <p className="font-mono text-[11.5px] font-semibold uppercase tracking-[0.2em] text-electric">
+              <p className="text-[13px] font-semibold tracking-[0.04em] text-electric">
                 Why Choose Bubll
               </p>
               <h2 className="mt-3 font-avenue text-3xl font-medium tracking-[-0.02em] text-navy-900 sm:text-4xl lg:text-[48px] lg:leading-[1.08]">
@@ -161,7 +164,7 @@ export default function HomePage() {
                         <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-slate-100 text-navy-900 transition-colors duration-300 group-hover:bg-electric group-hover:text-white">
                           <Icon className="h-5 w-5" />
                         </span>
-                        <span className="font-mono text-[12px] font-semibold text-slate-400">
+                        <span className="text-[13px] font-medium tabular-nums text-slate-400">
                           {feat.number}
                         </span>
                       </div>
@@ -191,7 +194,7 @@ export default function HomePage() {
         <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
           <div className="flex flex-col gap-5 md:flex-row md:items-end md:justify-between mb-12">
             <div className="max-w-2xl">
-              <p className="font-mono text-[11.5px] font-semibold uppercase tracking-[0.2em] text-electric">
+              <p className="text-[13px] font-semibold tracking-[0.04em] text-electric">
                 Sectors Served
               </p>
               <h2 className="mt-3 font-avenue text-3xl font-medium tracking-[-0.02em] text-navy-900 sm:text-4xl lg:text-[48px] lg:leading-[1.08]">
@@ -244,9 +247,6 @@ export default function HomePage() {
           </StaggerGrid>
         </div>
       </section>
-
-      {/* SECTION 11 — CLIENTS & PARTNERS MARQUEE */}
-      <ClientsMarquee />
 
       {/* SECTION 12 — TESTIMONIALS */}
       <TestimonialsCarousel />

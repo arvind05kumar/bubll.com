@@ -42,7 +42,7 @@ function ProductMiniPreview({ slug }: { slug: string }) {
       <div className="mt-6 rounded-xl border border-white/10 bg-white/[0.04] p-4">
         <div className="flex items-center justify-between text-[11px] text-slate-400 mb-3">
           <span>Virtual Engineering Centre</span>
-          <span className="text-cyan-soft font-mono">ACIM</span>
+          <span className="text-cyan-soft font-medium">ACIM</span>
         </div>
         <div className="grid grid-cols-3 gap-2">
           {[
@@ -88,7 +88,7 @@ function ProductMiniPreview({ slug }: { slug: string }) {
     <div className="mt-6 rounded-xl border border-white/10 bg-white/[0.04] p-4">
       <div className="flex items-center justify-between text-[11px] text-slate-400 mb-3">
         <span>Operating System Layer</span>
-        <span className="text-cyan-soft font-mono">BSM Core</span>
+        <span className="text-cyan-soft font-medium">BSM Core</span>
       </div>
       <div className="space-y-2 text-[11.5px]">
         <div className="flex items-center justify-between rounded-lg bg-navy-950/70 px-3 py-2 border border-white/10">
@@ -117,7 +117,7 @@ export function ProductEcosystem() {
       <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
         <div className="flex flex-col gap-5 md:flex-row md:items-end md:justify-between">
           <div className="max-w-2xl">
-            <p className="font-mono text-[11.5px] font-semibold uppercase tracking-[0.2em] text-electric">
+            <p className="text-[13px] font-semibold tracking-[0.04em] text-electric">
               Product Ecosystem
             </p>
             <h2 className="mt-3 font-avenue text-3xl font-medium tracking-[-0.02em] text-navy-900 sm:text-4xl lg:text-[48px] lg:leading-[1.08]">

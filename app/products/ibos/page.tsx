@@ -95,7 +95,7 @@ export default function IbosPage() {
 
           <div className="mt-12 rounded-2xl border border-slate-200 bg-surface-subtle p-7 sm:p-9 flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
             <div>
-              <p className="text-[12px] font-semibold uppercase tracking-[0.16em] text-electric">
+              <p className="text-[13px] font-semibold tracking-[0.04em] text-electric">
                 Partner Reference
               </p>
               <h3 className="mt-1.5 font-display text-xl font-bold text-navy-900">

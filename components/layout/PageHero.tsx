@@ -112,7 +112,7 @@ export function PageHero({
 
         <p
           className={cn(
-            "font-mono text-[11.5px] font-semibold uppercase tracking-[0.2em]",
+            "text-[13px] font-semibold tracking-[0.04em]",
             dark ? "text-cyan-soft" : "text-electric"
           )}
         >

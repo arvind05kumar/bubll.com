@@ -5,10 +5,10 @@ export default function NotFound() {
   return (
     <section className="flex min-h-[75vh] items-center justify-center bg-white px-5 pt-24 pb-20 text-center">
       <div className="max-w-lg">
-        <p className="font-mono text-[12px] font-semibold uppercase tracking-[0.2em] text-electric">
-          404 · Page Not Found
+        <p className="text-[13px] font-semibold tracking-[0.04em] text-electric">
+          404 — Page not found
         </p>
-        <h1 className="mt-4 font-display text-4xl font-bold tracking-tight text-navy-900 sm:text-5xl">
+        <h1 className="mt-4 font-avenue text-4xl font-medium tracking-[-0.02em] text-navy-900 sm:text-5xl">
           This Space Isn&apos;t Connected Yet.
         </h1>
         <p className="mt-4 text-[15.5px] leading-relaxed text-slate-600">

@@ -198,8 +198,8 @@ export function CinematicBuildingHero() {
           />
           <div className="absolute inset-0 bg-gradient-to-t from-[#06090e] via-[#06090e]/65 to-[#06090e]/35" />
           <div className="relative z-10 mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-10">
-            <p className="font-mono text-[11.5px] uppercase tracking-[0.22em] text-cyan-soft">
-              Bubll Automation · Smart Building Technology
+            <p className="text-[13px] font-medium tracking-[0.04em] text-cyan-soft">
+              Bubll Automation
             </p>
             <h1 className="mt-4 max-w-4xl font-avenue text-4xl font-medium leading-[1.04] tracking-[-0.02em] sm:text-6xl">
               Transforming Buildings Into{" "}
@@ -422,7 +422,7 @@ export function CinematicBuildingHero() {
                       }
                     >
                       <p
-                        className="font-mono text-[10px] font-semibold uppercase tracking-[0.14em]"
+                        className="text-[11px] font-semibold tracking-[0.02em]"
                         style={{ color: focusedSpot.color }}
                       >
                         {focusedSpot.label}
@@ -452,8 +452,8 @@ export function CinematicBuildingHero() {
             <div className="max-w-3xl">
               <div className="flex items-center gap-3">
                 <span className="h-px w-8 bg-cyan-soft" />
-                <p className="font-mono text-[11px] font-semibold uppercase tracking-[0.22em] text-cyan-soft sm:text-[12px]">
-                  Bubll Automation · Smart Building Technology
+                <p className="text-[13px] font-medium tracking-[0.04em] text-cyan-soft sm:text-[13.5px]">
+                  Bubll Automation
                 </p>
               </div>
 
@@ -503,8 +503,8 @@ export function CinematicBuildingHero() {
                   Download our brochure
                 </a>
                 <span className="hidden sm:inline text-white/30">|</span>
-                <span className="font-mono text-[11.5px] tracking-wide text-slate-300">
-                  BACnet · LoRaWAN · LoWPAN · REST API
+                <span className="text-[13px] font-normal text-slate-300/90">
+                  Open protocols: BACnet, LoRaWAN, LoWPAN &amp; REST API
                 </span>
               </div>
             </div>
@@ -516,23 +516,20 @@ export function CinematicBuildingHero() {
           style={{ opacity: cueOpacity }}
           className="pointer-events-none absolute inset-x-0 bottom-6 z-20 flex flex-col items-center gap-2 text-center"
         >
-          <span className="font-mono text-[10px] uppercase tracking-[0.26em] text-slate-200/90">
-            Scroll to inspect cutaway building
+          <span className="text-[11.5px] font-medium tracking-[0.06em] text-slate-200/85">
+            Scroll to explore
           </span>
           <ChevronDown className="h-4 w-4 text-cyan-soft animate-bounce" />
         </motion.div>
 
-        {/* LAYER 4A: Subtle Stage Header Once Cutaway Opens */}
+        {/* LAYER 4A: Subtle Stage Label Once Cutaway Opens */}
         <motion.div
           style={{ opacity: overlayOpacity, y: stageBadgeY }}
-          className="pointer-events-none absolute inset-x-0 top-22 z-20 flex justify-center px-5"
+          className="pointer-events-none absolute inset-x-0 top-24 z-20 flex justify-center px-5"
         >
-          <div className="inline-flex items-center gap-2.5 rounded-full border border-white/12 bg-[#06090e]/75 px-4 py-1.5 backdrop-blur-md">
-            <span className="h-2 w-2 rounded-full bg-cyan-soft shadow-[0_0_10px_#22d3ee]" />
-            <span className="font-mono text-[10px] uppercase tracking-[0.2em] text-slate-200">
-              Smart Building Cutaway · Hover glowing floor nodes
-            </span>
-          </div>
+          <p className="text-[12.5px] font-medium tracking-[0.03em] text-slate-300/90">
+            Interactive cutaway view — hover any floor indicator
+          </p>
         </motion.div>
 
         {/* LAYER 4B: Verified Company Stats / Specs Flanking Left & Right (Desktop) */}
@@ -541,29 +538,23 @@ export function CinematicBuildingHero() {
             {/* Left Specs Column */}
             <motion.div
               style={{ opacity: statsOpacity, x: statsLeftX }}
-              className="w-[248px] xl:w-[270px] space-y-4"
+              className="w-[248px] xl:w-[270px] space-y-5"
             >
               {leftStats.map((stat, idx) => (
                 <div
                   key={stat.id}
                   style={{ borderLeftColor: LEFT_ACCENTS[idx] }}
-                  className="border-l-2 bg-[#06090e]/65 pl-4 pr-3 py-3 backdrop-blur-md rounded-r-xl"
+                  className="border-l-2 bg-[#06090e]/60 pl-4 pr-3 py-3.5 backdrop-blur-md rounded-r-xl"
                 >
-                  <p
-                    className="font-mono text-[10px] uppercase tracking-[0.18em]"
-                    style={{ color: LEFT_ACCENTS[idx] }}
-                  >
-                    SPEC 0{idx + 1}
-                  </p>
-                  <p className="mt-1 font-avenue text-[34px] font-semibold tracking-tight text-white tabular-nums leading-none">
+                  <p className="font-avenue text-[36px] font-semibold tracking-tight text-white tabular-nums leading-none">
                     {stat.prefix ?? ""}
                     {stat.value.toLocaleString("en-GB")}
                     {stat.suffix}
                   </p>
-                  <p className="mt-1.5 text-[12.5px] font-semibold leading-snug text-slate-100">
+                  <p className="mt-1.5 text-[13px] font-semibold leading-snug text-slate-100">
                     {stat.label}
                   </p>
-                  <p className="mt-0.5 text-[11px] leading-snug text-slate-400">
+                  <p className="mt-0.5 text-[11.5px] leading-snug text-slate-400">
                     {stat.sublabel}
                   </p>
                 </div>
@@ -573,29 +564,23 @@ export function CinematicBuildingHero() {
             {/* Right Specs Column */}
             <motion.div
               style={{ opacity: statsOpacity, x: statsRightX }}
-              className="w-[248px] xl:w-[270px] space-y-4 text-right"
+              className="w-[248px] xl:w-[270px] space-y-5 text-right"
             >
               {rightStats.map((stat, idx) => (
                 <div
                   key={stat.id}
                   style={{ borderRightColor: RIGHT_ACCENTS[idx] }}
-                  className="border-r-2 bg-[#06090e]/65 pr-4 pl-3 py-3 backdrop-blur-md rounded-l-xl"
+                  className="border-r-2 bg-[#06090e]/60 pr-4 pl-3 py-3.5 backdrop-blur-md rounded-l-xl"
                 >
-                  <p
-                    className="font-mono text-[10px] uppercase tracking-[0.18em]"
-                    style={{ color: RIGHT_ACCENTS[idx] }}
-                  >
-                    SPEC 0{idx + 4}
-                  </p>
-                  <p className="mt-1 font-avenue text-[34px] font-semibold tracking-tight text-white tabular-nums leading-none">
+                  <p className="font-avenue text-[36px] font-semibold tracking-tight text-white tabular-nums leading-none">
                     {stat.prefix ?? ""}
                     {stat.value.toLocaleString("en-GB")}
                     {stat.suffix}
                   </p>
-                  <p className="mt-1.5 text-[12.5px] font-semibold leading-snug text-slate-100">
+                  <p className="mt-1.5 text-[13px] font-semibold leading-snug text-slate-100">
                     {stat.label}
                   </p>
-                  <p className="mt-0.5 text-[11px] leading-snug text-slate-400">
+                  <p className="mt-0.5 text-[11.5px] leading-snug text-slate-400">
                     {stat.sublabel}
                   </p>
                 </div>
@@ -636,25 +621,25 @@ export function CinematicBuildingHero() {
           style={{ opacity: overlayOpacity }}
           className="pointer-events-none absolute inset-x-0 bottom-5 z-20 hidden lg:flex justify-center px-5"
         >
-          <div className="flex items-center gap-4 rounded-full border border-white/10 bg-[#06090e]/75 px-5 py-2 font-mono text-[10px] uppercase tracking-[0.14em] text-slate-300 backdrop-blur-md">
-            <span className="inline-flex items-center gap-1.5">
-              <span className="h-2 w-2 rounded-full bg-[#FBBF24]" />
+          <div className="flex items-center gap-6 text-[12px] font-medium text-slate-300/90">
+            <span className="inline-flex items-center gap-2">
+              <span className="h-1.5 w-1.5 rounded-full bg-[#FBBF24]" />
               Lighting
             </span>
-            <span className="inline-flex items-center gap-1.5">
-              <span className="h-2 w-2 rounded-full bg-[#C084FC]" />
+            <span className="inline-flex items-center gap-2">
+              <span className="h-1.5 w-1.5 rounded-full bg-[#C084FC]" />
               Occupancy
             </span>
-            <span className="inline-flex items-center gap-1.5">
-              <span className="h-2 w-2 rounded-full bg-[#22D3EE]" />
+            <span className="inline-flex items-center gap-2">
+              <span className="h-1.5 w-1.5 rounded-full bg-[#22D3EE]" />
               HVAC &amp; Water
             </span>
-            <span className="inline-flex items-center gap-1.5">
-              <span className="h-2 w-2 rounded-full bg-[#34D399]" />
+            <span className="inline-flex items-center gap-2">
+              <span className="h-1.5 w-1.5 rounded-full bg-[#34D399]" />
               Energy &amp; Carbon
             </span>
-            <span className="inline-flex items-center gap-1.5">
-              <span className="h-2 w-2 rounded-full bg-[#F97316]" />
+            <span className="inline-flex items-center gap-2">
+              <span className="h-1.5 w-1.5 rounded-full bg-[#F97316]" />
               Safety Core
             </span>
           </div>

@@ -290,7 +290,7 @@ export function InteroperabilityNetwork() {
         {/* Header Row */}
         <div className="flex flex-col gap-6 lg:flex-row lg:items-end lg:justify-between mb-10">
           <div className="max-w-2xl">
-            <p className="font-mono text-[11.5px] font-semibold uppercase tracking-[0.2em] text-cyan-soft">
+            <p className="text-[13px] font-semibold tracking-[0.04em] text-cyan-soft">
               Connected IoT Ecosystem
             </p>
             <h2 className="mt-3 font-avenue text-3xl font-medium tracking-[-0.02em] text-white sm:text-4xl lg:text-[46px] lg:leading-[1.08]">
@@ -331,11 +331,11 @@ export function InteroperabilityNetwork() {
           {/* Interactive SVG Network Diagram */}
           <div className="lg:col-span-8 relative overflow-hidden rounded-2xl border border-white/10 bg-navy-900/75 p-4 sm:p-5 backdrop-blur-sm">
             {/* Stage Labels */}
-            <div className="mb-3 grid grid-cols-4 gap-2 text-[10px] font-mono uppercase tracking-[0.14em] text-slate-400">
-              <span>01 · Field Systems</span>
-              <span className="text-center">02 · Gateways &amp; APIs</span>
-              <span className="text-center">03 · Cloud Infra</span>
-              <span className="text-right text-cyan-soft">04 · Platform</span>
+            <div className="mb-3 grid grid-cols-4 gap-2 text-[11px] font-medium text-slate-400">
+              <span>Field Systems</span>
+              <span className="text-center">Gateways &amp; APIs</span>
+              <span className="text-center">Cloud Infrastructure</span>
+              <span className="text-right text-cyan-soft">Central Platform</span>
             </div>
 
             <div className="overflow-x-auto">
@@ -485,9 +485,9 @@ export function InteroperabilityNetwork() {
                             y={node.y + 70}
                             textAnchor="middle"
                             fill="#22D3EE"
-                            className="font-mono text-[9.5px] font-semibold tracking-widest"
+                            className="font-sans text-[10px] font-medium tracking-wide"
                           >
-                            CORE PLATFORM
+                            Core Platform
                           </text>
                           <line
                             x1={node.x + 22}
@@ -529,7 +529,7 @@ export function InteroperabilityNetwork() {
                             x={node.x + 32}
                             y={node.y + node.h / 2 + 12}
                             fill="#94A3B8"
-                            className="font-mono text-[9.5px]"
+                            className="font-sans text-[10px]"
                           >
                             {node.sub}
                           </text>
@@ -553,8 +553,8 @@ export function InteroperabilityNetwork() {
                   Manufacturer Agnostic
                 </span>
               </div>
-              <span className="font-mono text-[10.5px] text-slate-400">
-                Click or hover any node to inspect
+              <span className="text-[11.5px] text-slate-400">
+                Select any node to inspect
               </span>
             </div>
           </div>
@@ -578,15 +578,15 @@ export function InteroperabilityNetwork() {
                     >
                       <ActiveIcon className="h-5 w-5" />
                     </span>
-                    <span className="rounded-full border border-white/15 bg-white/5 px-2.5 py-1 font-mono text-[10px] uppercase tracking-[0.12em] text-cyan-soft">
-                      {activeNode.layer} Layer
+                    <span className="rounded-full border border-white/15 bg-white/5 px-2.5 py-1 text-[11px] font-medium capitalize text-cyan-soft">
+                      {activeNode.layer} layer
                     </span>
                   </div>
 
                   <h3 className="mt-5 font-display text-2xl font-bold tracking-tight text-white">
                     {activeNode.label}
                   </h3>
-                  <p className="mt-1 font-mono text-[11px] text-cyan-soft">
+                  <p className="mt-1 text-[12px] font-medium text-cyan-soft">
                     {activeNode.protocol}
                   </p>
                   <p className="mt-3 text-[14px] leading-relaxed text-slate-300">
@@ -594,8 +594,8 @@ export function InteroperabilityNetwork() {
                   </p>
 
                   <div className="mt-5 rounded-xl border border-white/10 bg-navy-950/60 p-3.5">
-                    <p className="text-[10px] font-mono uppercase tracking-[0.14em] text-slate-400">
-                      Information Flow
+                    <p className="text-[11px] font-medium text-slate-400">
+                      Information flow
                     </p>
                     <p className="mt-1 text-[13px] font-semibold text-white">
                       {activeNode.flowDirection}

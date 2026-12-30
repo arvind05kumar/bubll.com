@@ -42,7 +42,7 @@ export default function SentinllPage() {
       <section className="py-20 lg:py-28">
         <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
           <div className="max-w-2xl mb-14">
-            <p className="text-[12px] font-semibold uppercase tracking-[0.18em] text-electric">
+            <p className="text-[13px] font-semibold tracking-[0.04em] text-electric">
               It&apos;s Not Just Data, It&apos;s Our Futures
             </p>
             <h2 className="mt-3 font-display text-3xl font-bold tracking-tight text-navy-900 sm:text-4xl">
@@ -114,7 +114,7 @@ export default function SentinllPage() {
       <section className="border-t border-slate-200 bg-surface-subtle py-20 lg:py-24">
         <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
           <div className="max-w-2xl mb-10">
-            <p className="text-[12px] font-semibold uppercase tracking-[0.18em] text-electric">
+            <p className="text-[13px] font-semibold tracking-[0.04em] text-electric">
               Portfolio Intelligence
             </p>
             <h2 className="mt-2 font-display text-3xl font-bold tracking-tight text-navy-900">

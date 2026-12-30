@@ -4,7 +4,6 @@ import {
   Manrope,
   Cormorant_Garamond,
   Playfair_Display,
-  JetBrains_Mono,
 } from "next/font/google";
 import "./globals.css";
 import { Navbar } from "@/components/navigation/Navbar";
@@ -39,13 +38,6 @@ const playfair = Playfair_Display({
   weight: ["400", "500", "600", "700"],
   style: ["normal", "italic"],
   variable: "--font-playfair",
-  display: "swap",
-});
-
-const jetbrainsMono = JetBrains_Mono({
-  subsets: ["latin"],
-  weight: ["400", "500", "600"],
-  variable: "--font-jetbrains-mono",
   display: "swap",
 });
 
@@ -137,7 +129,7 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${inter.variable} ${manrope.variable} ${cormorant.variable} ${playfair.variable} ${jetbrainsMono.variable}`}
+      className={`${inter.variable} ${manrope.variable} ${cormorant.variable} ${playfair.variable}`}
     >
       <body className="min-h-screen bg-white text-navy-900 antialiased selection:bg-electric selection:text-white">
         <script

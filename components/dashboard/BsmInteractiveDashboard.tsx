@@ -266,9 +266,8 @@ export function BsmInteractiveDashboard({
               <p className="font-display text-[13.5px] font-bold text-navy-900">
                 {productLabel}
               </p>
-              <span className="inline-flex items-center gap-1 rounded-full bg-emerald-50 px-2 py-0.5 text-[10px] font-semibold text-emerald-700">
-                <span className="h-1.5 w-1.5 rounded-full bg-emerald-500 animate-pulse" />
-                Demo Active
+              <span className="inline-flex items-center rounded-full bg-slate-100 px-2 py-0.5 text-[10.5px] font-semibold text-slate-600">
+                Sample data
               </span>
             </div>
             <p className="flex items-center gap-1 text-[11px] text-slate-500">
@@ -295,7 +294,7 @@ export function BsmInteractiveDashboard({
                 type="button"
                 onClick={() => setRange(r.id)}
                 className={cn(
-                  "rounded-md px-2.5 py-1 font-mono text-[11px] font-semibold transition-all cursor-pointer",
+                  "rounded-md px-2.5 py-1 text-[11.5px] font-semibold transition-all cursor-pointer",
                   range === r.id
                     ? "bg-electric text-white shadow-sm"
                     : "text-slate-600 hover:text-navy-900"
@@ -575,7 +574,7 @@ export function BsmInteractiveDashboard({
                         <span className="text-[11.5px] font-semibold text-navy-900">{z.zone}</span>
                         <span className="h-2 w-2 rounded-full bg-emerald-500" />
                       </div>
-                      <p className="mt-1 font-mono text-[11px] text-slate-600">
+                      <p className="mt-1 text-[11.5px] text-slate-600">
                         {z.occ} · <span className="text-electric font-semibold">{z.state}</span>
                       </p>
                     </div>
@@ -625,7 +624,7 @@ export function BsmInteractiveDashboard({
                           </div>
                         </div>
                         <div className="flex items-center gap-3 shrink-0">
-                          <span className="font-mono text-[12px] font-semibold text-slate-700 tabular-nums">
+                          <span className="text-[12.5px] font-semibold text-slate-700 tabular-nums">
                             {row.efficiency}
                           </span>
                           <span
@@ -697,12 +696,12 @@ export function BsmInteractiveDashboard({
                         <span className="text-[12.5px] font-semibold text-navy-900">
                           {item.title}
                         </span>
-                        <span className="shrink-0 font-mono text-[10.5px] text-slate-400">
+                        <span className="shrink-0 text-[11px] text-slate-400">
                           {item.time}
                         </span>
                       </div>
                       <p className="mt-1 text-[11.5px] text-slate-600">{item.detail}</p>
-                      <p className="mt-1.5 font-mono text-[10.5px] font-medium text-electric">
+                      <p className="mt-1.5 text-[11px] font-medium text-electric">
                         {item.site}
                       </p>
                     </motion.div>
@@ -791,7 +790,7 @@ export function BsmInteractiveDashboard({
                             </p>
                           </div>
                         </div>
-                        <span className="font-mono text-[11px] font-semibold text-navy-900 tabular-nums">
+                        <span className="text-[11.5px] font-semibold text-navy-900 tabular-nums">
                           {env.pct}%
                         </span>
                       </div>
@@ -881,7 +880,7 @@ export function BsmInteractiveDashboard({
                             <span className="h-2.5 w-2.5 rounded-full" style={{ backgroundColor: entry.color }} />
                             {entry.name}
                           </span>
-                          <span className="font-mono font-semibold text-navy-900 tabular-nums">
+                          <span className="font-semibold text-navy-900 tabular-nums">
                             {entry.value}%
                           </span>
                         </li>

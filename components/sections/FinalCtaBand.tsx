@@ -42,7 +42,7 @@ export function FinalCtaBand({
       </svg>
 
       <div className="relative mx-auto max-w-4xl px-5 text-center sm:px-8">
-        <p className="font-mono text-[11.5px] font-semibold uppercase tracking-[0.22em] text-cyan-soft">
+        <p className="text-[13px] font-semibold tracking-[0.04em] text-cyan-soft">
           Start Your Transformation
         </p>
         <h2 className="mt-4 font-avenue text-3xl font-medium tracking-[-0.02em] text-white sm:text-5xl lg:text-[56px] lg:leading-[1.06]">

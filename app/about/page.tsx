@@ -47,8 +47,6 @@ export default function AboutPage() {
                 sizes="(max-width: 1024px) 100vw, 50vw"
                 containerClassName="aspect-[16/10] shadow-[0_24px_60px_rgba(7,21,39,0.1)]"
                 parallaxOffset={22}
-                tag="Smart Workspace"
-                caption="Engineering · Building Automation · Sustainability"
               />
             </div>
             <div className="lg:col-span-6 space-y-5 text-[15.5px] leading-[1.72] text-slate-600">
@@ -166,7 +164,7 @@ export default function AboutPage() {
                 key={step.period}
                 className="relative rounded-2xl border border-white/10 bg-white/[0.03] p-6"
               >
-                <span className="font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-cyan-soft">
+                <span className="text-[12px] font-semibold text-cyan-soft tabular-nums">
                   0{i + 1} · {step.period}
                 </span>
                 <h3 className="mt-4 font-display text-lg font-bold text-white">

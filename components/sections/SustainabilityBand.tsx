@@ -16,7 +16,7 @@ export function SustainabilityBand() {
           {/* Editorial Copy */}
           <div className="lg:col-span-5">
             <Reveal>
-              <p className="font-mono text-[11.5px] font-semibold uppercase tracking-[0.2em] text-electric">
+              <p className="text-[13px] font-semibold tracking-[0.04em] text-electric">
                 Sustainability &amp; Carbon Reduction
               </p>
               <h2 className="mt-3 font-avenue text-3xl font-medium tracking-[-0.02em] text-navy-900 sm:text-4xl lg:text-[46px] lg:leading-[1.08]">
@@ -98,8 +98,6 @@ export function SustainabilityBand() {
                     sizes="(max-width: 1024px) 100vw, 58vw"
                     containerClassName="h-full w-full rounded-none border-0"
                     parallaxOffset={26}
-                    tag="Sustainable Architecture"
-                    caption="Net Zero Ready · Adaptive Carbon Intensity Modelling"
                   />
                 </div>
 

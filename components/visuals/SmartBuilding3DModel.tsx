@@ -1043,11 +1043,11 @@ export function SmartBuilding3DModel({
       <div className="relative z-20 flex flex-wrap items-center justify-between gap-2 border-b border-white/10 bg-navy-950/75 px-4 py-3 backdrop-blur-md">
         <div className="flex items-center gap-2.5">
           <span className="inline-flex h-2 w-2 rounded-full bg-cyan-soft shadow-[0_0_10px_#22d3ee]" />
-          <span className="font-mono text-[11px] uppercase tracking-[0.14em] text-slate-200">
-            Interactive 3D Smart Building Model
+          <span className="text-[12.5px] font-semibold text-slate-100">
+            3D Smart Building Model
           </span>
-          <span className="hidden sm:inline rounded-full border border-white/15 bg-white/5 px-2 py-0.5 text-[10px] font-medium text-slate-300">
-            Drag to orbit · Click components
+          <span className="hidden sm:inline text-[11.5px] text-slate-400">
+            Drag to orbit · Click any system
           </span>
         </div>
 
@@ -1155,18 +1155,18 @@ export function SmartBuilding3DModel({
           <div
             ref={hubLabelRef}
             style={{ left: 0, top: 0 }}
-            className="absolute whitespace-nowrap rounded-md border border-cyan-soft/50 bg-navy-950/90 px-2.5 py-1 font-mono text-[10px] font-bold tracking-widest text-cyan-soft shadow-[0_0_18px_rgba(34,211,238,0.28)]"
+            className="absolute whitespace-nowrap rounded-md border border-cyan-soft/50 bg-navy-950/90 px-2.5 py-1 text-[10.5px] font-semibold tracking-wide text-cyan-soft shadow-[0_0_18px_rgba(34,211,238,0.28)]"
           >
-            BUBLL CORE HUB
+            Bubll Core Hub
           </div>
         </div>
       </div>
 
       {/* Bottom Legend Bar */}
-      <div className="relative z-20 flex flex-wrap items-center justify-between gap-2 border-t border-white/10 bg-navy-950/80 px-4 py-2.5 text-[11px] text-slate-400">
-        <span>7 Core 3D Subsystems · Animated Hub Telemetry</span>
-        <span className="font-mono text-[10.5px] text-cyan-soft">
-          Illustrative Architecture Visualisation
+      <div className="relative z-20 flex flex-wrap items-center justify-between gap-2 border-t border-white/10 bg-navy-950/80 px-4 py-2.5 text-[11.5px] text-slate-400">
+        <span>7 connected building systems</span>
+        <span className="text-slate-400">
+          Interactive architectural model
         </span>
       </div>
     </div>

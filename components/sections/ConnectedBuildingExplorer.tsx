@@ -41,8 +41,8 @@ const SmartBuilding3DModel = dynamic(
     loading: () => (
       <div className="flex h-[510px] w-full flex-col items-center justify-center rounded-2xl border border-navy-800 bg-navy-950 text-slate-300">
         <Box className="h-8 w-8 text-cyan-soft animate-pulse" />
-        <p className="mt-3 font-mono text-[11px] uppercase tracking-[0.16em]">
-          Initialising 3D Building Model…
+        <p className="mt-3 text-[13px] font-medium text-slate-300">
+          Loading 3D building view…
         </p>
       </div>
     ),
@@ -198,7 +198,7 @@ export function ConnectedBuildingExplorer() {
                     >
                       <SelectedIcon className="h-5 w-5" />
                     </span>
-                    <span className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-slate-50 px-2.5 py-1 font-mono text-[10.5px] text-slate-600">
+                    <span className="inline-flex items-center gap-1.5 rounded-full border border-slate-200 bg-slate-50 px-2.5 py-1 text-[11px] font-medium text-slate-600">
                       <Radio className="h-3 w-3 text-electric" />
                       {selected.protocol}
                     </span>
@@ -253,8 +253,8 @@ export function ConnectedBuildingExplorer() {
                       </li>
                     ))}
                   </ul>
-                  <p className="mt-3 text-[10.5px] text-slate-400">
-                    Illustrative demonstration telemetry · Not live building data
+                  <p className="mt-3 text-[11px] text-slate-400">
+                    Illustrative sample readings
                   </p>
                 </div>
               </motion.div>
@@ -263,19 +263,10 @@ export function ConnectedBuildingExplorer() {
         </div>
       </div>
 
-      {/* Extended 11-Discipline Strip */}
-      <div className="rounded-2xl border border-slate-200 bg-surface-subtle p-4 sm:p-5">
-        <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
-          <p className="text-[11.5px] font-semibold uppercase tracking-[0.16em] text-slate-600">
-            All 11 Connected Building Disciplines
-          </p>
-          <p className="text-[12px] text-slate-500">
-            Click any discipline to focus its linked 3D building layer
-          </p>
-        </div>
-        <div className="flex flex-wrap gap-2">
+      {/* Minimal Architectural Discipline Tabs (no pill box clutter) */}
+      <div className="border-t border-slate-200 pt-5">
+        <div className="flex flex-wrap items-center gap-x-6 gap-y-3">
           {CONNECTED_SYSTEMS.map((sys) => {
-            const Icon = ICON_MAP[sys.iconName] ?? Cpu;
             const active = sys.id === selectedId;
             return (
               <button
@@ -283,13 +274,12 @@ export function ConnectedBuildingExplorer() {
                 type="button"
                 onClick={() => setSelectedId(sys.id)}
                 className={cn(
-                  "inline-flex items-center gap-2 rounded-full border px-3.5 py-2 text-[12.5px] font-semibold transition-all cursor-pointer",
+                  "relative pb-1.5 text-[13.5px] font-medium transition-colors cursor-pointer",
                   active
-                    ? "border-navy-900 bg-navy-900 text-white shadow-sm"
-                    : "border-slate-200 bg-white text-navy-900 hover:border-electric/60 hover:text-electric"
+                    ? "text-navy-900 font-semibold border-b-2 border-electric"
+                    : "text-slate-500 hover:text-navy-900 border-b-2 border-transparent"
                 )}
               >
-                <Icon className="h-3.5 w-3.5" />
                 {sys.shortName}
               </button>
             );

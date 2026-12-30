@@ -22,7 +22,6 @@
   --font-display: var(--font-manrope), "Manrope", system-ui, sans-serif;
   --font-editorial: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
   --font-avenue: var(--font-playfair), "Playfair Display", Georgia, serif;
-  --font-mono: var(--font-jetbrains-mono), "JetBrains Mono", ui-monospace, monospace;
 }
 
 :root {

@@ -35,7 +35,7 @@ export function TestimonialsCarousel() {
       <div className="mx-auto max-w-6xl px-5 sm:px-8 lg:px-10">
         <div className="flex flex-col gap-6 border-b border-slate-200 pb-8 sm:flex-row sm:items-end sm:justify-between">
           <div>
-            <p className="font-mono text-[11.5px] font-semibold uppercase tracking-[0.2em] text-electric">
+            <p className="text-[13px] font-semibold tracking-[0.04em] text-electric">
               Client Perspectives
             </p>
             <h2 className="mt-2 font-avenue text-3xl font-medium tracking-[-0.02em] text-navy-900 sm:text-4xl lg:text-[44px]">

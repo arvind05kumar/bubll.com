@@ -62,8 +62,6 @@ export default function IndustriesPage() {
                     sizes="(max-width: 1024px) 100vw, 50vw"
                     containerClassName="aspect-[4/3] shadow-[0_20px_50px_rgba(7,21,39,0.08)]"
                     parallaxOffset={22}
-                    tag={`Sector 0${idx + 1}`}
-                    caption={sector.name}
                   />
                 </div>
 
@@ -72,7 +70,7 @@ export default function IndustriesPage() {
                     reversed ? "lg:col-span-6 lg:order-1" : "lg:col-span-6"
                   }
                 >
-                  <span className="font-mono text-[12px] font-semibold text-electric">
+                  <span className="font-editorial italic text-[18px] font-medium text-electric tabular-nums">
                     0{idx + 1} / 08
                   </span>
                   <h2 className="mt-2 font-avenue text-3xl font-medium tracking-[-0.02em] text-navy-900 sm:text-4xl">

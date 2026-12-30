@@ -12,11 +12,14 @@ export function ClientsMarquee() {
     >
       <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10 mb-10 flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
         <div>
-          <p className="text-[12px] font-semibold uppercase tracking-[0.18em] text-electric">
-            Trusted Across The Industry
+          <p className="text-[13px] font-semibold tracking-[0.04em] text-electric">
+            Trusted Across the Industry
           </p>
-          <h2 className="mt-2 font-display text-2xl font-bold tracking-tight text-navy-900 sm:text-3xl">
-            Clients &amp; Delivery Partners
+          <h2 className="mt-2 font-avenue text-3xl font-medium tracking-[-0.02em] text-navy-900 sm:text-[36px]">
+            Clients &amp;{" "}
+            <em className="font-editorial italic font-normal text-electric">
+              Delivery Partners
+            </em>
           </h2>
         </div>
         <p className="max-w-sm text-[13.5px] text-slate-500">
