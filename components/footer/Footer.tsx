@@ -63,9 +63,10 @@ export function Footer() {
               />
             </Link>
             <p className="mt-5 max-w-sm text-[14.5px] leading-relaxed text-slate-400">
-              Multi-award-winning smart building automation, real-time analytics
-              and IoT integration turning connected infrastructure into
-              sustainable, high-performing environments.
+              Multi-award-winning UK smart building automation, building energy
+              management systems (BEMS), real-time analytics and IoT integration
+              turning connected commercial infrastructure into sustainable, Net
+              Zero–ready environments.
             </p>
             <div className="mt-6 flex items-center gap-3">
               <a
@@ -213,6 +214,20 @@ export function Footer() {
               </li>
             </ul>
           </div>
+        </div>
+
+        {/* Natural SEO Capabilities Summary */}
+        <div className="border-t border-white/10 py-6 text-[12.5px] leading-relaxed text-slate-500">
+          <p>
+            <span className="font-medium text-slate-300">Core Capabilities:</span>{" "}
+            Smart Building Automation · Building Energy Management Systems (BEMS)
+            · Energy Information Systems (EIS) · Fault Detection &amp; Diagnostics
+            (FDD) · Wireless IoT Sensor Integration (BACnet, Modbus, LoRaWAN,
+            LoWPAN &amp; REST API) · Automated Meter Reading (AMR) · Carbon
+            Reduction &amp; Net Zero Building Operations · Indoor Air Quality
+            (IAQ) Monitoring · Commercial Real Estate &amp; Smart Office
+            Analytics · Remote Virtual Engineering across Surrey &amp; the UK.
+          </p>
         </div>
 
         {/* Bottom Legal Bar */}

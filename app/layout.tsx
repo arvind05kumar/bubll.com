@@ -8,6 +8,7 @@ import {
 import "./globals.css";
 import { Navbar } from "@/components/navigation/Navbar";
 import { Footer } from "@/components/footer/Footer";
+import { LogoEntryPreloader } from "@/components/layout/LogoEntryPreloader";
 import { SmoothScrollProvider } from "@/components/layout/SmoothScrollProvider";
 import { SITE_CONFIG } from "@/lib/constants/site-data";
 
@@ -67,6 +68,13 @@ export const metadata: Metadata = {
     "Fault Detection and Diagnostics",
     "IoT Building Integration",
     "Sustainable Building Operations",
+    "Building Energy Management System UK",
+    "Smart Office Automation",
+    "BACnet LoRaWAN Building Sensors",
+    "Carbon Reduction Software",
+    "Net Zero Building Analytics",
+    "Automated Meter Reading AMR",
+    "Virtual Engineering Centre",
   ],
   openGraph: {
     type: "website",
@@ -139,6 +147,7 @@ export default function RootLayout({
           }}
         />
         <SmoothScrollProvider>
+          <LogoEntryPreloader />
           <a
             href="#main-content"
             className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-lg focus:bg-navy-900 focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-white"
