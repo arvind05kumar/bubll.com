@@ -7,8 +7,8 @@ import { motion, AnimatePresence, useReducedMotion } from "framer-motion";
 const SESSION_KEY = "bubll_intro_seen";
 
 /**
- * Brief, refined brand logo entry curtain (~1.05s total, shown once per session).
- * Never blocks SSR/SEO and skips immediately under prefers-reduced-motion.
+ * Brief circular brand logo intro (~1.1s total, shown once per session).
+ * Draws an animated ring around the circular Bubll emblem, then closes in a smooth circle iris.
  */
 export function LogoEntryPreloader() {
   const [visible, setVisible] = useState(false);
@@ -26,7 +26,7 @@ export function LogoEntryPreloader() {
     setVisible(true);
     const timer = window.setTimeout(() => {
       setVisible(false);
-    }, 820);
+    }, 860);
 
     return () => window.clearTimeout(timer);
   }, [prefersReduced]);
@@ -36,38 +36,79 @@ export function LogoEntryPreloader() {
       {visible && (
         <motion.div
           key="bubll-logo-intro"
-          initial={{ y: "0%" }}
-          exit={{ y: "-100%" }}
-          transition={{ duration: 0.48, ease: [0.76, 0, 0.24, 1] }}
+          initial={{ clipPath: "circle(150% at 50% 50%)", opacity: 1 }}
+          exit={{ clipPath: "circle(0% at 50% 50%)", opacity: 0.92 }}
+          transition={{ duration: 0.5, ease: [0.76, 0, 0.24, 1] }}
           aria-hidden="true"
-          className="fixed inset-0 z-[120] flex flex-col items-center justify-center bg-[#06090e] pointer-events-none"
+          className="fixed inset-0 z-[120] flex items-center justify-center bg-[#06090e] pointer-events-none"
         >
-          <motion.div
-            initial={{ opacity: 0, scale: 0.92, y: 8 }}
-            animate={{ opacity: 1, scale: 1, y: 0 }}
-            transition={{ duration: 0.36, ease: [0.22, 1, 0.36, 1] }}
-            className="flex flex-col items-center"
-          >
-            <div className="rounded-2xl bg-white/95 px-6 py-3.5 shadow-[0_20px_60px_rgba(0,102,255,0.22)]">
+          <div className="relative flex h-44 w-44 items-center justify-center sm:h-52 sm:w-52">
+            {/* Soft expanding concentric ripples */}
+            <motion.span
+              initial={{ scale: 0.72, opacity: 0.55 }}
+              animate={{ scale: 1.42, opacity: 0 }}
+              transition={{ duration: 0.95, ease: [0.22, 1, 0.36, 1] }}
+              className="absolute inset-4 rounded-full border border-cyan-soft/45"
+            />
+            <motion.span
+              initial={{ scale: 0.65, opacity: 0.45 }}
+              animate={{ scale: 1.24, opacity: 0 }}
+              transition={{ duration: 0.85, delay: 0.14, ease: [0.22, 1, 0.36, 1] }}
+              className="absolute inset-6 rounded-full border border-electric/50"
+            />
+
+            {/* Animated circular SVG progress ring */}
+            <svg
+              viewBox="0 0 180 180"
+              className="absolute inset-0 h-full w-full -rotate-90"
+              aria-hidden="true"
+            >
+              <defs>
+                <linearGradient id="introRingGrad" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stopColor="#0066FF" />
+                  <stop offset="55%" stopColor="#22D3EE" />
+                  <stop offset="100%" stopColor="#34D399" />
+                </linearGradient>
+              </defs>
+              <circle
+                cx="90"
+                cy="90"
+                r="78"
+                fill="none"
+                stroke="rgba(255,255,255,0.1)"
+                strokeWidth="2"
+              />
+              <motion.circle
+                cx="90"
+                cy="90"
+                r="78"
+                fill="none"
+                stroke="url(#introRingGrad)"
+                strokeWidth="2.8"
+                strokeLinecap="round"
+                initial={{ pathLength: 0 }}
+                animate={{ pathLength: 1 }}
+                transition={{ duration: 0.72, ease: [0.22, 1, 0.36, 1] }}
+              />
+            </svg>
+
+            {/* Circular logo emblem */}
+            <motion.div
+              initial={{ opacity: 0, scale: 0.76 }}
+              animate={{ opacity: 1, scale: 1 }}
+              transition={{ duration: 0.38, ease: [0.22, 1, 0.36, 1] }}
+              className="relative flex h-28 w-28 items-center justify-center rounded-full bg-white/95 p-4 shadow-[0_16px_50px_rgba(0,102,255,0.28)] sm:h-32 sm:w-32 sm:p-5"
+            >
               <Image
                 src="/logos/Bubll_automation_logo.png"
                 alt="Bubll Automation"
                 width={226}
                 height={130}
                 priority
-                className="h-12 w-auto object-contain sm:h-14"
+                className="h-auto w-full object-contain"
               />
-            </div>
-
-            <div className="mt-6 h-[2px] w-40 overflow-hidden rounded-full bg-white/15">
-              <motion.div
-                initial={{ scaleX: 0 }}
-                animate={{ scaleX: 1 }}
-                transition={{ duration: 0.68, ease: [0.22, 1, 0.36, 1] }}
-                className="h-full w-full origin-left bg-gradient-to-r from-electric via-cyan-soft to-emerald-400"
-              />
-            </div>
-          </motion.div>
+            </motion.div>
+          </div>
         </motion.div>
       )}
     </AnimatePresence>
